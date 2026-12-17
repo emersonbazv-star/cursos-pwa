@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f3a2e">
+  <meta name="description" content="Protótipo de app para coordenação de cursos operacionais. Dados fictícios.">
+  <title>Cursos Operacionais (protótipo)</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="edicao-btn" id="edicaoBtn" aria-label="Trocar edição do curso">
+      <span class="edicao-nome" id="edicaoNome">…</span>
+      <span class="edicao-fase" id="edicaoFase"></span>
+    </button>
+    <button class="sync" id="syncBtn" aria-label="Sincronizar">
+      <span class="sync-dot" id="syncDot"></span>
+      <span id="syncTxt">…</span>
+    </button>
+  </header>
+  <div class="proto-aviso">Protótipo · dados fictícios · nada é enviado</div>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar">
+    <a href="#/painel" data-tab="painel"><span class="ico">◉</span>Painel</a>
+    <a href="#/efetivo" data-tab="efetivo"><span class="ico">☰</span>Efetivo</a>
+    <a href="#/lancar" data-tab="lancar" class="tab-mais" aria-label="Lançar"><span class="plus">+</span></a>
+    <a href="#/custos" data-tab="custos"><span class="ico">$</span>Custos</a>
+    <a href="#/ocorrencias" data-tab="ocorrencias"><span class="ico">!</span>Ocorr.</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
